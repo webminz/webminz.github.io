@@ -5,3 +5,6 @@ _site
 node_modules
 .vscode
 .jekyll-cache/Jekyll/Cache
+
+/.quarto/
+**/*.quarto_ipynb
