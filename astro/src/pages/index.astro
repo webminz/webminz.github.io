@@ -1,0 +1,30 @@
+---
+import Header from '../components/header.astro';
+import Base from '../layouts/Base.astro';
+import '../styles/profile.css';
+---
+
+<Header></Header>
+<Base>
+<main class="container" style="padding-block-end: var(--space-24);">
+<section class="hero">
+<h1 class="hero__title">About me</h1>
+<img class="profile-picture" src="/public/profile.jpg">
+<p class="hero__subtitle">
+        Hi! I am Computer Science Researcher working as an <em>Associate Professor</em>
+        (or "førsteamanuensis" as they call it in Norwegian) at the <a href="https://www.hvl.no/person/?user=Patrick.Stuenkel">Western Norway University of Applied Sciences (HVL)</a>.
+</p>
+<p class="hero__subtitle">Simultaneously, I am also employed as a part-time researcher at the local <a href="https://www.helse-bergen.no/">University Hospital</a>,
+    where I am working on <a href="https://www.helse-bergen.no/piv/workflow-optimization">workflow optimization</a> in the context of a Digitization project
+    in Pathology, called <a href="https://www.helse-bergen.no/piv">PiV</a>.</p>
+<p class="hero__subtitle">
+    During my Ph.D, I wrote on the topic of <em>Software Interoperability and Consistency Management</em>. The thesis openly accessible at the 
+    <a href="https://nva.sikt.no/registration/0198cc3df452-6baf5561-e00d-4a03-867a-e824043ce263">Norwegian Research Information Repository (NVA).</a>.
+    Related to this, I was building a tool called <a href="https://corrlang.drstrudel.eu/">CorrLang</a>.
+</p>
+</section>
+
+
+</main>
+
+</Base>
