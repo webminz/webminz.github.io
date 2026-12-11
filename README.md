@@ -1,4 +1,22 @@
-Open Github Respository for my personal website.
+# My personal homepage
 
-Based on [Jekyll](https://jekyllrb.com/) (MIT License).
-Using the [researcher](https://github.com/ankitsultana/researcher) theme by [Anki Sultana](https://github.com/ankitsultana) (GNU GPL v3).
+- [ ] walk through the Astro tutorial far enough to get the glimpse of how it works and how to add interactivity
+    - [X] try to apply Claude generated CSS design system
+    - [ ] add favicon
+    - [ ] make profile picture with transparent background and mirrored
+    - [ ] make dark-mode toggle working
+    - [ ] import header without encoding issues
+    - [ ] try to make a small quiz with survey.js
+- [ ] Make a quarto "raw" page that makes use of most features and then hook it up in Astro
+    - [ ] callouts 
+    - [ ] multi-figs 
+    - [ ] cross-references
+    - [ ] a big book tab style table 
+    - [ ] some python generated visualization
+    - [ ] bibtex reference 
+    - [ ] side-bar content
+    - [ ] equation
+- [ ] Interactivity islands (maybe using vue.js)
+    - [ ] nva.sikt API for getting bib data
+    - [ ] quizzes (using survey.js)
+    - [ ] terminal emulater (using xterm.js)

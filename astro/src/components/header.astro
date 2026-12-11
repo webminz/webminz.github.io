@@ -1,0 +1,30 @@
+<header class="site-header">
+  <div class="site-header__inner">
+    <a href="/" class="site-header__logo">~/ Patrick Stünkel, Ph.D.</a>
+    <nav class="nav">
+      <!-- <a href="#" class="nav__link nav__link--active" aria-current="page">Blog</a> -->
+      <!-- <a href="#" class="nav__link">Teaching</a> -->
+      <!-- <a href="#" class="nav__link">Research</a> -->
+      <!-- <a href="#" class="nav__link">About</a> -->
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle theme" title="Toggle theme">
+        <span class="theme-toggle__icon">◑</span>
+      </button>
+    </nav>
+  </div>
+</header>
+
+<script>
+  // With no explicit choice, the effective theme comes from the OS preference,
+  // so read that instead of assuming "light" (otherwise the first click does nothing in dark OS mode).
+  function currentTheme(): 'light' | 'dark' {
+    const attr = document.documentElement.getAttribute('data-theme');
+    if (attr === 'light' || attr === 'dark') return attr;
+    return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  }
+
+  document.getElementById('theme-toggle')?.addEventListener('click', () => {
+    const next = currentTheme() === 'dark' ? 'light' : 'dark';
+    document.documentElement.setAttribute('data-theme', next);
+    localStorage.setItem('theme', next);
+  });
+</script>

@@ -1,0 +1,19 @@
+/* Round profile picture whose edge fades softly into the page background */
+.profile-picture {
+    height: 150px;
+    width: 150px;
+    margin: -10px 0 var(--space-4) var(--space-6);
+    float: right;
+    border-radius: 50%;
+    object-fit: cover;
+    -webkit-mask-image: radial-gradient(circle closest-side, #000 85%, transparent 100%);
+    mask-image: radial-gradient(circle closest-side, #000 85%, transparent 100%);
+}
+
+/* ---- Project boxes ---------------------------------------- */
+.project-boxes {
+    clear: both;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: var(--space-6);
+}
