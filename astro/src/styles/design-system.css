@@ -168,7 +168,7 @@
     /* Surfaces — shifted one step lighter for a cleaner, more neutral feel */
     --color-bg: #faf6e8;
     --color-bg-hard: #fcf9f0;
-    --color-bg-soft: var(--gruvbox-light0);
+    --color-bg-soft: var(--gruvbox-light0-hard);
     --color-surface-1: var(--gruvbox-light0-soft);
     --color-surface-2: var(--gruvbox-light1);
     --color-surface-3: var(--gruvbox-light2);
